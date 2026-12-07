@@ -1,0 +1,133 @@
+{
+  "total_papers": 7241,
+  "year_min": 1987,
+  "year_max": 2017,
+  "vocab_size": 18000,
+  "svd_dims": 48,
+  "by_year": [
+    {
+      "year": 1987,
+      "count": 90
+    },
+    {
+      "year": 1988,
+      "count": 94
+    },
+    {
+      "year": 1989,
+      "count": 101
+    },
+    {
+      "year": 1990,
+      "count": 143
+    },
+    {
+      "year": 1991,
+      "count": 144
+    },
+    {
+      "year": 1992,
+      "count": 127
+    },
+    {
+      "year": 1993,
+      "count": 158
+    },
+    {
+      "year": 1994,
+      "count": 140
+    },
+    {
+      "year": 1995,
+      "count": 152
+    },
+    {
+      "year": 1996,
+      "count": 152
+    },
+    {
+      "year": 1997,
+      "count": 150
+    },
+    {
+      "year": 1998,
+      "count": 151
+    },
+    {
+      "year": 1999,
+      "count": 150
+    },
+    {
+      "year": 2000,
+      "count": 152
+    },
+    {
+      "year": 2001,
+      "count": 197
+    },
+    {
+      "year": 2002,
+      "count": 207
+    },
+    {
+      "year": 2003,
+      "count": 198
+    },
+    {
+      "year": 2004,
+      "count": 207
+    },
+    {
+      "year": 2005,
+      "count": 207
+    },
+    {
+      "year": 2006,
+      "count": 204
+    },
+    {
+      "year": 2007,
+      "count": 217
+    },
+    {
+      "year": 2008,
+      "count": 250
+    },
+    {
+      "year": 2009,
+      "count": 262
+    },
+    {
+      "year": 2010,
+      "count": 292
+    },
+    {
+      "year": 2011,
+      "count": 306
+    },
+    {
+      "year": 2012,
+      "count": 368
+    },
+    {
+      "year": 2013,
+      "count": 360
+    },
+    {
+      "year": 2014,
+      "count": 411
+    },
+    {
+      "year": 2015,
+      "count": 403
+    },
+    {
+      "year": 2016,
+      "count": 569
+    },
+    {
+      "year": 2017,
+      "count": 679
+    }
+  ]
+}
